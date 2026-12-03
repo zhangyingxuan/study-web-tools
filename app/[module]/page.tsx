@@ -7,6 +7,7 @@ const modules = {
   math: { title: '口算练习', description: '在线生成加减法口算练习题，选择范围并打印。' },
   english: { title: '英文书写', description: '在线生成英文单词书写练习，轻松打印英文练习纸。' },
   pinyin: { title: '拼音练习', description: '在线生成拼音书写练习，帮助孩子练习声母、韵母和声调。' },
+  'pinyin-hanzi': { title: '看拼音写汉字', description: '输入中文自动生成拼音标注，生成拼音在上、汉字在下的练习纸。' },
 } as const;
 type Module = keyof typeof modules;
 export function generateStaticParams() { return Object.keys(modules).map((module) => ({ module })); }
